@@ -77,7 +77,7 @@ Stock analysis, backtesting and paper trading app for Nepal, India and US market
 
 ### Skills
 
-`HTML` &nbsp; `CSS` &nbsp; `JavaScript` &nbsp; `Node.js` &nbsp; `EJS` &nbsp; `Progressive Web Apps` &nbsp; `GitHub Pages`
+`HTML` &nbsp; `CSS` &nbsp; `JavaScript` &nbsp; `Node.js` &nbsp; `EJS` &nbsp; `Python` &nbsp; `FastAPI` &nbsp; `React` &nbsp; `Progressive Web Apps` &nbsp; `GitHub Pages`
 
 ---
 
