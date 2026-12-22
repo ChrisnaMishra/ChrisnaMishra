@@ -33,7 +33,7 @@ Measure, estimate, quote and order app for fabricators working with Hulas Metal 
 
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA">
 
-<a href="https://chrisnamishra.github.io/HMC-SMART-FEBRICATOR/"><img src="https://img.shields.io/badge/Open_App-0A7E8C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open App"></a> <a href="https://github.com/ChrisnaMishra/HMC-SMART-FEBRICATOR"><img src="https://img.shields.io/badge/Code-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
+<a href="https://chrisnamishra.github.io/HMC-SMART-FABRICATOR/"><img src="https://img.shields.io/badge/Open_App-0A7E8C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open App"></a> <a href="https://github.com/ChrisnaMishra/HMC-SMART-FABRICATOR"><img src="https://img.shields.io/badge/Code-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
 
 </td>
 </tr>
