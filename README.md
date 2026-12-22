@@ -67,7 +67,7 @@ Stock analysis, backtesting and paper trading app for Nepal, India and US market
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
 
-*Private project*
+<a href="https://github.com/ChrisnaMishra/NEPSE-alpha/issues/8"><img src="https://img.shields.io/badge/Help_Build_It-2E7D32?style=for-the-badge&logo=github&logoColor=white" alt="Help Build It"></a> <a href="https://github.com/ChrisnaMishra/NEPSE-alpha"><img src="https://img.shields.io/badge/Code-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
 
 </td>
 </tr>
