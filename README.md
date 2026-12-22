@@ -59,6 +59,18 @@ One-page measure, estimate and quote tool for stainless steel 304 products.
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 📈 NEPSE Alpha
+Stock analysis, backtesting and paper trading app for Nepal, India and US markets. Education and research only; no real-money trading.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+
+*Private project*
+
+</td>
+</tr>
 </table>
 
 ---
